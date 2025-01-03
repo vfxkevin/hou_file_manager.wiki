@@ -5,3 +5,8 @@ Welcome to the hou_file_manager wiki!
 Pane Tab
 
 ![hou_file_manager_pane_tab](https://github.com/user-attachments/assets/67130c8c-2be0-4c0d-91f1-efdc1c55eea4)
+
+Houdini Package Browser
+
+![houdini_package_browser](https://github.com/user-attachments/assets/a6f6637a-21a8-4e61-ab56-6bfbed7aa2e0)
+
