@@ -1,5 +1,14 @@
 Welcome to the hou_file_manager wiki!
 
+Please refer to the README on the main page for help and installation documents.
+
+
+***
+
+UI screenshots are uploaded below used by README:
+
+Main UI
+
 ![hou_file_manager_gui_01](https://github.com/user-attachments/assets/72080231-e58c-43fc-b32f-6c56a8f03f2f)
 
 Pane Tab
