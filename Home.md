@@ -31,4 +31,10 @@ Package loaded:
 
 ![package_loaded](https://github.com/user-attachments/assets/83e0e8a1-002a-4d5f-974b-cb9488e7ac6b)
 
+File Manager Shelf:
 
+![file_manager_shelf](https://github.com/user-attachments/assets/3d872471-af7b-479d-8a10-9386d30c448f)
+
+Network Editor Radial Menu:
+
+![network_editor_radial_menu](https://github.com/user-attachments/assets/9c3f813d-1e7f-4c24-a063-31749b3733d0)
